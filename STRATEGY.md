@@ -16,3 +16,5 @@ The entry treats the gift tag as microfiction rather than a greeting. It opens w
 ## Validation
 
 The program checks the character count, rejects leading or trailing whitespace, newlines, and em dashes, then writes the single line with a trailing newline to the configured output directory.
+
+Validated locally before submission.
